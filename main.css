@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    background: white;
+    font-family: serif;
+}
+
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    width: 1000px;
+    padding: 15px;
+    background: #d9d9d9;
+}
+
+.card{
+    flex: 1 1 220px;
+    background: white;
+    padding: 20px;
+}
+
+.card h2{
+    margin-bottom: 15px;
+}
